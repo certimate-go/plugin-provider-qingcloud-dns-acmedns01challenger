@@ -1,0 +1,4 @@
+{
+  "plugin.qingcloud-dns.name": "青云 - 云解析 DNS",
+  "plugin.qingcloud-dns.description": "通过 青云 - 云解析 DNS 完成 ACME DNS-01 验证。"
+}

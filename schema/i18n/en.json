@@ -1,0 +1,4 @@
+{
+  "plugin.qingcloud-dns.name": "QingCloud - DNS",
+  "plugin.qingcloud-dns.description": "ACME DNS-01 via QingCloud - DNS."
+}
