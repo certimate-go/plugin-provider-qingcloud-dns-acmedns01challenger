@@ -1,4 +1,11 @@
 {
   "plugin.qingcloud-dns.name": "QingCloud - DNS",
-  "plugin.qingcloud-dns.description": "ACME DNS-01 via QingCloud - DNS."
+  "plugin.qingcloud-dns.description": "ACME DNS-01 via QingCloud - DNS.",
+  "plugin.qingcloud-dns.access.name": "QingCloud",
+  "plugin.qingcloud-dns.access.accessKeyId.label": "QingCloud AccessKeyID",
+  "plugin.qingcloud-dns.access.accessKeyId.placeholder": "Please enter QingCloud AccessKeyID",
+  "plugin.qingcloud-dns.access.accessKeyId.tooltip": "For more information, see <a href=\"https://console.qingcloud.com/access_keys/\" target=\"_blank\">https://console.qingcloud.com/access_keys/</a>",
+  "plugin.qingcloud-dns.access.secretAccessKey.label": "QingCloud SecretAccessKey",
+  "plugin.qingcloud-dns.access.secretAccessKey.placeholder": "Please enter QingCloud SecretAccessKey",
+  "plugin.qingcloud-dns.access.secretAccessKey.tooltip": "For more information, see <a href=\"https://console.qingcloud.com/access_keys/\" target=\"_blank\">https://console.qingcloud.com/access_keys/</a>"
 }
