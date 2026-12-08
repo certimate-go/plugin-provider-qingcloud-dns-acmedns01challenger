@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "qingcloud",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "accessKeyId",
+        "valueType": "text",
+        "labelKey": "plugin.qingcloud-dns.access.accessKeyId.label",
+        "placeholderKey": "plugin.qingcloud-dns.access.accessKeyId.placeholder",
+        "tooltipKey": "plugin.qingcloud-dns.access.accessKeyId.tooltip",
+        "tooltipHtml": true,
+        "default": "",
+        "autoComplete": "new-password",
+        "required": true
+      },
+      {
+        "name": "secretAccessKey",
+        "valueType": "secret",
+        "labelKey": "plugin.qingcloud-dns.access.secretAccessKey.label",
+        "placeholderKey": "plugin.qingcloud-dns.access.secretAccessKey.placeholder",
+        "tooltipKey": "plugin.qingcloud-dns.access.secretAccessKey.tooltip",
+        "tooltipHtml": true,
+        "default": "",
+        "secret": true,
+        "autoComplete": "new-password",
+        "required": true
+      }
+    ]
+  }
+}

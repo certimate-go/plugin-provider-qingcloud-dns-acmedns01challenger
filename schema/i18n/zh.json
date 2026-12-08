@@ -1,4 +1,11 @@
 {
   "plugin.qingcloud-dns.name": "青云 - 云解析 DNS",
-  "plugin.qingcloud-dns.description": "通过 青云 - 云解析 DNS 完成 ACME DNS-01 验证。"
+  "plugin.qingcloud-dns.description": "通过 青云 - 云解析 DNS 完成 ACME DNS-01 验证。",
+  "plugin.qingcloud-dns.access.name": "青云",
+  "plugin.qingcloud-dns.access.accessKeyId.label": "青云 AccessKeyID",
+  "plugin.qingcloud-dns.access.accessKeyId.placeholder": "请输入青云 AccessKeyID",
+  "plugin.qingcloud-dns.access.accessKeyId.tooltip": "这是什么？请参阅 <a href=\"https://console.qingcloud.com/access_keys/\" target=\"_blank\">https://console.qingcloud.com/access_keys/</a>",
+  "plugin.qingcloud-dns.access.secretAccessKey.label": "青云 SecretAccessKey",
+  "plugin.qingcloud-dns.access.secretAccessKey.placeholder": "请输入青云 SecretAccessKey",
+  "plugin.qingcloud-dns.access.secretAccessKey.tooltip": "这是什么？请参阅 <a href=\"https://console.qingcloud.com/access_keys/\" target=\"_blank\">https://console.qingcloud.com/access_keys/</a>"
 }
